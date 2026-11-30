@@ -26,6 +26,7 @@ TOP 아래에서 control_unit이 버튼, 스위치, UART 명령을 받아 watch 
 - tb_integ_top.v: TOP 전체 self-checking 테스트 (UART 명령 경로, 모드 전환 시 버튼 격리, 센서 동시 ON 등), PASS/FAIL 집계
 - tb_unit_edge.v: 단위 경계 조건 테스트
 - tb_final_dht11.v: DHT11 응답 / 40bit 수신 테스트
+- [ai-verification-agent/](ai-verification-agent): Gemini API 기반 AI 검증 평가 agent (코드만 공개)
 
 ## Environment
 Vivado 2020.2 / Basys3 (Basys-3-Master.xdc)
