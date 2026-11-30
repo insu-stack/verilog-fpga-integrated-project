@@ -17,7 +17,7 @@ TOP 아래에서 control_unit이 버튼, 스위치, UART 명령을 받아 watch 
 | top.v | 전체 통합, 공용 1us tick 생성 |
 | control_unit.v | 입력(버튼/스위치/UART) 분배, UART 응답 생성 |
 | watch.v, stopwatch.v | 시계 / 스톱워치 |
-| sor4.v (sr04_cntr) | HC-SR04 거리 측정 FSM |
+| sr04.v (sr04_cntr) | HC-SR04 거리 측정 FSM |
 | dht11.v (dht11_controller) | DHT11 단선 통신 FSM |
 | uart.v, uart_tx.v, uart_rx.v, fifo.v | UART + FIFO |
 | fnd_mux.v, fnd_controller.v | 표시 선택 및 FND 구동 |
